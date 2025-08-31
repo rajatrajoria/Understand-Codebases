@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Store CODEBASE_PATH internally
-_current_codebase_path = "/uploaded_codebases/project"
+_current_codebase_path = "C://Users/Rajat Rajoria/Desktop/My Projects/Codebase Understanding Agent"
 
 def get_codebase_path():
     return _current_codebase_path
